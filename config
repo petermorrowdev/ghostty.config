@@ -1,0 +1,21 @@
+# ghostty +show-config --default --docs
+# ghostty +list-themes
+
+theme = greenight
+
+# font
+
+font-family = DroidSansM Nerd Font Mono
+
+font-feature = calt
+font-feature = liga # mahballs
+font-feature = ss13
+
+font-size = 14
+window-inherit-font-size = true
+
+# background
+
+background-opacity = 0.85
+background-blur-radius = 20
+keybind = shift+enter=text:\n
